@@ -1,0 +1,8 @@
+<wpml-config>
+	<admin-texts>
+		<key name="rss_feed_tools_settings">
+			<key name="excerpt_link_text"/>
+			<key name="signature_text"/>
+		</key>
+	</admin-texts>
+</wpml-config>

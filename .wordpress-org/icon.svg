@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="RSS Feed Tools">
+<rect width="256" height="256" fill="#ffb81c"/>
+<g fill="none" stroke="#3d0f33" stroke-width="30" stroke-linecap="round">
+<path d="M58 122A76 76 0 0 1 134 198"/>
+<path d="M58 60A138 138 0 0 1 144 90"/>
+</g>
+<circle cx="66" cy="190" r="23" fill="#3d0f33"/>
+<g fill="#fff"><circle cx="172.600" cy="121.200" r="14"/><circle cx="188.100" cy="152.100" r="14"/><circle cx="195.300" cy="186" r="14"/></g>
+</svg>

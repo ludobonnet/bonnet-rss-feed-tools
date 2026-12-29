@@ -1,0 +1,26 @@
+{
+  "name": "ludobonnet/rss-feed-tools",
+  "description": "Shorten the posts in your RSS feed, add featured images and sign them with a link to your site.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "authors": [{ "name": "Ludo Bonnet", "homepage": "https://bonnet.pro" }],
+  "require": { "php": ">=8.1" },
+  "require-dev": {
+    "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+    "phpcompatibility/phpcompatibility-wp": "^2.1",
+    "phpunit/phpunit": "^9.6",
+    "szepeviktor/phpstan-wordpress": "^2.0",
+    "wp-coding-standards/wpcs": "^3.1",
+    "yoast/phpunit-polyfills": "^2.0 || ^3.0 || ^4.0"
+  },
+  "config": {
+    "allow-plugins": { "dealerdirect/phpcodesniffer-composer-installer": true },
+    "platform": { "php": "8.1.0" },
+    "sort-packages": true
+  },
+  "scripts": {
+    "lint": "phpcs",
+    "analyse": "phpstan analyse --memory-limit=1G",
+    "test": "phpunit"
+  }
+}
