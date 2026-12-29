@@ -2,6 +2,11 @@
 
 All notable changes to this project are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## 1.0.1
+
+### Changed
+- The plugin is now called Beanie RSS Feed Tools. Its files, filters, option and text domain are renamed to match. The previous name was never distributed on WordPress.org, so there is nothing to migrate.
+
 ## 1.0.0
 
 First public version.

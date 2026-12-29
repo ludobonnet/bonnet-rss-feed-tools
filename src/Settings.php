@@ -2,19 +2,19 @@
 /**
  * Plugin settings.
  *
- * @package RssFeedTools
+ * @package BeanieRssFeedTools
  */
 
 declare( strict_types=1 );
 
-namespace RssFeedTools;
+namespace BeanieRssFeedTools;
 
 /**
  * Immutable settings, stored in a single option. Everything is off by default.
  */
 final class Settings {
 
-	public const OPTION = 'rss_feed_tools_settings';
+	public const OPTION = 'beanie_rss_feed_tools_settings';
 
 	/** Version of the stored structure, for future migrations. */
 	public const SCHEMA = 1;

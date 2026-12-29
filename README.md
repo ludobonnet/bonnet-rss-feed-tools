@@ -1,6 +1,6 @@
-# RSS Feed Tools
+# Beanie RSS Feed Tools
 
-[![Tests](https://github.com/ludobonnet/rss-feed-tools/actions/workflows/tests.yml/badge.svg)](https://github.com/ludobonnet/rss-feed-tools/actions/workflows/tests.yml)
+[![Tests](https://github.com/ludobonnet/beanie-rss-feed-tools/actions/workflows/tests.yml/badge.svg)](https://github.com/ludobonnet/beanie-rss-feed-tools/actions/workflows/tests.yml)
 
 A WordPress plugin that shortens the posts in your RSS feed, adds featured images and signs each post with a link to your site.
 
@@ -8,7 +8,7 @@ A WordPress plugin that shortens the posts in your RSS feed, adds featured image
 
 ## What it does
 
-WordPress sends your full posts in its feed, without their featured image. RSS Feed Tools lets you change that, one option at a time. Everything is off until you turn it on.
+WordPress sends your full posts in its feed, without their featured image. Beanie RSS Feed Tools lets you change that, one option at a time. Everything is off until you turn it on.
 
 | Option | Result |
 |---|---|
@@ -27,14 +27,14 @@ There is no upsell, no tracking and no external request. The plugin stores one o
 
 ## Installation
 
-The plugin is not in the WordPress.org directory yet. To install it from this repository, put it in a folder named `rss-feed-tools`:
+The plugin is not in the WordPress.org directory yet. To install it from this repository, put it in a folder named `beanie-rss-feed-tools`:
 
 ```bash
 cd wp-content/plugins
-git clone https://github.com/ludobonnet/rss-feed-tools.git
+git clone https://github.com/ludobonnet/beanie-rss-feed-tools.git
 ```
 
-Activate it, then go to **Settings > RSS Feed Tools**. There is nothing to build: Composer is only used for development.
+Activate it, then go to **Settings > Beanie RSS Feed Tools**. There is nothing to build: Composer is only used for development.
 
 ## What changes in the feed
 
@@ -58,7 +58,7 @@ Five filters let you exclude posts, choose another image, change the length or t
 
 ```php
 add_filter(
-	'rss_feed_tools_enabled',
+	'beanie_rss_feed_tools_enabled',
 	static fn( bool $enabled, WP_Post $post ): bool => $enabled && ! has_category( 'sponsored', $post ),
 	10,
 	2

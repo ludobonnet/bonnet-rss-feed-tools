@@ -8,157 +8,154 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-27T20:10:07+00:00\n"
-"Project-Id-Version: RSS Feed Tools – Shorten Posts, Add Images & Signature 1.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/rss-feed-tools\n"
-"X-Domain: rss-feed-tools\n"
+"POT-Creation-Date: 2026-12-29T19:54:27+00:00\n"
+"Project-Id-Version: Beanie RSS Feed Tools 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/beanie-rss-feed-tools\n"
+"X-Domain: beanie-rss-feed-tools\n"
 "X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: rss-feed-tools.php:3
-msgid "RSS Feed Tools – Shorten Posts, Add Images & Signature"
+#: beanie-rss-feed-tools.php:3
+#: src/Admin/Page.php:45
+#: src/Admin/Page.php:110
+msgid "Beanie RSS Feed Tools"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: rss-feed-tools.php:4
-msgid "https://github.com/ludobonnet/rss-feed-tools"
+#: beanie-rss-feed-tools.php:4
+msgid "https://github.com/ludobonnet/beanie-rss-feed-tools"
 msgstr ""
 
 #. Description of the plugin
-#: rss-feed-tools.php:5
+#: beanie-rss-feed-tools.php:5
 msgid "Shorten the posts in your RSS feed, add featured images and sign them with a link to your site."
 msgstr ""
 
 #. Author of the plugin
-#: rss-feed-tools.php:9
+#: beanie-rss-feed-tools.php:9
 msgid "Ludo Bonnet"
 msgstr ""
 
 #. Author URI of the plugin
-#: rss-feed-tools.php:10
+#: beanie-rss-feed-tools.php:10
 msgid "https://bonnet.pro"
 msgstr ""
 
-#: src/Admin/Page.php:45
-#: src/Admin/Page.php:100
-msgid "RSS Feed Tools"
-msgstr ""
-
-#: src/Admin/Page.php:55
+#: src/Admin/Page.php:65
 msgid "Settings"
 msgstr ""
 
-#: src/Admin/Page.php:74
+#: src/Admin/Page.php:84
 msgid "Post length"
 msgstr ""
 
-#: src/Admin/Page.php:75
+#: src/Admin/Page.php:85
 msgid "Shorten posts"
 msgstr ""
 
-#: src/Admin/Page.php:76
+#: src/Admin/Page.php:86
 msgid "Number of words"
 msgstr ""
 
-#: src/Admin/Page.php:77
+#: src/Admin/Page.php:87
 msgid "Link text"
 msgstr ""
 
-#: src/Admin/Page.php:79
+#: src/Admin/Page.php:89
 msgid "Featured image"
 msgstr ""
 
-#: src/Admin/Page.php:80
-#: src/Admin/Page.php:129
+#: src/Admin/Page.php:90
+#: src/Admin/Page.php:139
 msgid "Add the image"
 msgstr ""
 
-#: src/Admin/Page.php:81
+#: src/Admin/Page.php:91
 msgid "Image size"
 msgstr ""
 
-#: src/Admin/Page.php:83
+#: src/Admin/Page.php:93
 msgid "Signature"
 msgstr ""
 
-#: src/Admin/Page.php:84
+#: src/Admin/Page.php:94
 msgid "Sign posts"
 msgstr ""
 
-#: src/Admin/Page.php:85
-#: src/Admin/Page.php:202
+#: src/Admin/Page.php:95
+#: src/Admin/Page.php:212
 msgid "Position"
 msgstr ""
 
-#: src/Admin/Page.php:86
+#: src/Admin/Page.php:96
 msgid "Text"
 msgstr ""
 
-#: src/Admin/Page.php:109
+#: src/Admin/Page.php:119
 msgid "Feed address:"
 msgstr ""
 
-#: src/Admin/Page.php:120
+#: src/Admin/Page.php:130
 msgid "Feed readers and caches can take a few hours to show your changes."
 msgstr ""
 
-#: src/Admin/Page.php:130
+#: src/Admin/Page.php:140
 msgid "At the start of the content, for people"
 msgstr ""
 
-#: src/Admin/Page.php:132
+#: src/Admin/Page.php:142
 msgid "As an enclosure, for newsletters and most feed readers"
 msgstr ""
 
-#: src/Admin/Page.php:134
+#: src/Admin/Page.php:144
 msgid "As Media RSS, for news aggregators"
 msgstr ""
 
-#: src/Admin/Page.php:145
+#: src/Admin/Page.php:155
 msgid "Original image"
 msgstr ""
 
 #. translators: 1: name of an image size, 2: maximum width, 3: maximum height, in pixels.
-#: src/Admin/Page.php:148
+#: src/Admin/Page.php:158
 #, php-format
 msgid "%1$s (%2$d × %3$d)"
 msgstr ""
 
-#: src/Admin/Page.php:159
+#: src/Admin/Page.php:169
 msgid "Shorten posts and add a “Read more” link"
 msgstr ""
 
-#: src/Admin/Page.php:172
+#: src/Admin/Page.php:182
 msgid "Counted in characters for languages written without spaces."
 msgstr ""
 
-#: src/Admin/Page.php:191
+#: src/Admin/Page.php:201
 msgid "Add a signature to each post"
 msgstr ""
 
-#: src/Admin/Page.php:199
+#: src/Admin/Page.php:209
 msgid "After the content"
 msgstr ""
 
-#: src/Admin/Page.php:200
+#: src/Admin/Page.php:210
 msgid "Before the content"
 msgstr ""
 
 #. translators: 1 to 4: placeholders, such as [post_title].
-#: src/Admin/Page.php:228
+#: src/Admin/Page.php:238
 #, php-format
 msgid "Available: %1$s and %2$s (links), %3$s and %4$s (addresses). Basic HTML is allowed."
 msgstr ""
 
-#: src/Admin/Page.php:242
+#: src/Admin/Page.php:252
 msgid "Your feed is not modified: no option is active yet."
 msgstr ""
 
-#: src/Admin/Page.php:245
+#: src/Admin/Page.php:255
 msgid "Yoast SEO also adds text to each post of your feed. Empty its RSS settings to avoid a double signature."
 msgstr ""
 
-#: src/Admin/Page.php:248
+#: src/Admin/Page.php:258
 msgid "Shortening posts has no effect: WordPress already sends summaries only (Settings > Reading)."
 msgstr ""
 

@@ -4,7 +4,7 @@ Thank you for your help. For anything larger than a small fix, please open an is
 
 ## What fits in this plugin
 
-RSS Feed Tools changes the feeds WordPress already has. It does not import feeds, create new ones, or contact other sites. New options must be off by default.
+Beanie RSS Feed Tools changes the feeds WordPress already has. It does not import feeds, create new ones, or contact other sites. New options must be off by default.
 
 ## Set up
 
@@ -12,7 +12,7 @@ You need PHP 8.1 or later, Composer, and an **empty** MySQL or MariaDB database.
 
 ```bash
 composer install
-bin/install-wp-tests.sh latest /tmp/rss-feed-tools-wp
+bin/install-wp-tests.sh latest /tmp/beanie-rss-feed-tools-wp
 ```
 
 See the top of `bin/install-wp-tests.sh` for the database settings.
@@ -20,7 +20,7 @@ See the top of `bin/install-wp-tests.sh` for the database settings.
 ## Check your changes
 
 ```bash
-WP_TESTS_DIR=/tmp/rss-feed-tools-wp/tests composer test
+WP_TESTS_DIR=/tmp/beanie-rss-feed-tools-wp/tests composer test
 composer lint
 composer analyse
 ```
@@ -36,11 +36,11 @@ GitHub runs the same checks on PHP 8.1 to 8.5, on multisite, and with Plugin Che
 
 ## Texts and translations
 
-Write texts in English, as full sentences, with the `rss-feed-tools` text domain. If you add or change one, update the template with [WP-CLI](https://wp-cli.org/), then the French translation:
+Write texts in English, as full sentences, with the `beanie-rss-feed-tools` text domain. If you add or change one, update the template with [WP-CLI](https://wp-cli.org/), then the French translation:
 
 ```bash
-wp i18n make-pot . languages/rss-feed-tools.pot --domain=rss-feed-tools --exclude=vendor,tests,build
-wp i18n update-po languages/rss-feed-tools.pot languages/rss-feed-tools-fr_FR.po
+wp i18n make-pot . languages/beanie-rss-feed-tools.pot --domain=beanie-rss-feed-tools --exclude=vendor,tests,build
+wp i18n update-po languages/beanie-rss-feed-tools.pot languages/beanie-rss-feed-tools-fr_FR.po
 wp i18n make-mo languages
 ```
 

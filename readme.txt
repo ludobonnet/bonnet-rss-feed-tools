@@ -1,10 +1,10 @@
-=== RSS Feed Tools – Shorten Posts, Add Images & Signature ===
+=== Beanie RSS Feed Tools ===
 Contributors: ludobonnet
 Tags: rss, feed, excerpt, featured image, media rss
 Requires at least: 6.8
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,7 +12,7 @@ Shorten the posts in your RSS feed, add featured images and sign them with a lin
 
 == Description ==
 
-WordPress sends your full posts in its RSS feed, without their featured image. RSS Feed Tools lets you change that, one option at a time. Every option is off until you turn it on.
+WordPress sends your full posts in its RSS feed, without their featured image. Beanie RSS Feed Tools lets you change that, one option at a time. Every option is off until you turn it on.
 
 = Shorter posts =
 
@@ -44,13 +44,13 @@ The settings screen shows your latest post with the saved settings, both as peop
 * No tracking and no request to any other site.
 * One option in your database, removed when you delete the plugin.
 * RSS 2 and Atom feeds are supported. Media RSS is for RSS 2 only.
-* Filters for developers, [documented on GitHub](https://github.com/ludobonnet/rss-feed-tools/blob/main/docs/hooks.md).
+* Filters for developers, [documented on GitHub](https://github.com/ludobonnet/beanie-rss-feed-tools/blob/main/docs/hooks.md).
 
 == Installation ==
 
-1. In your WordPress admin, go to Plugins > Add Plugin and search for "RSS Feed Tools".
+1. In your WordPress admin, go to Plugins > Add Plugin and search for "Beanie RSS Feed Tools".
 2. Install and activate the plugin.
-3. Go to Settings > RSS Feed Tools, choose your options and save.
+3. Go to Settings > Beanie RSS Feed Tools, choose your options and save.
 4. Check the preview at the bottom of the screen.
 
 == Frequently Asked Questions ==
@@ -63,19 +63,19 @@ Feed readers also keep their own copy. WordPress tells them that a feed has chan
 
 = Why is there no image in my newsletter? =
 
-Newsletter services read images from different places. Try the enclosure first, then Media RSS, and check the documentation of your service. The post also needs a featured image: RSS Feed Tools does not use the other images of the post.
+Newsletter services read images from different places. Try the enclosure first, then Media RSS, and check the documentation of your service. The post also needs a featured image: Beanie RSS Feed Tools does not use the other images of the post.
 
 Some services only read new posts. Test with a post published after you changed the settings.
 
 = Why are there two signatures? =
 
-Yoast SEO adds its own text to each post of the feed by default. RSS Feed Tools tells you when that is the case. Keep the one you prefer: turn off the signature here, or empty the RSS fields in the settings of Yoast SEO.
+Yoast SEO adds its own text to each post of the feed by default. Beanie RSS Feed Tools tells you when that is the case. Keep the one you prefer: turn off the signature here, or empty the RSS fields in the settings of Yoast SEO.
 
 = What is the difference with the "Excerpt" option of WordPress? =
 
 In Settings > Reading, WordPress can send an excerpt instead of the full post: the one you wrote by hand, or the first words of the post without paragraphs.
 
-RSS Feed Tools keeps the paragraphs, lets you choose the length and adds a link to the post. To use it, choose "Full text" in Settings > Reading. With "Excerpt", shortening has no effect, but the image and the signature still work.
+Beanie RSS Feed Tools keeps the paragraphs, lets you choose the length and adds a link to the post. To use it, choose "Full text" in Settings > Reading. With "Excerpt", shortening has no effect, but the image and the signature still work.
 
 = Do shortened posts keep their links and lists? =
 
@@ -95,7 +95,7 @@ Yes, with WPML or Polylang: the signature and the text of the link are declared 
 
 = Can I exclude some posts? =
 
-Yes, with a few lines of code. See the `rss_feed_tools_enabled` filter in the [documentation for developers](https://github.com/ludobonnet/rss-feed-tools/blob/main/docs/hooks.md).
+Yes, with a few lines of code. See the `beanie_rss_feed_tools_enabled` filter in the [documentation for developers](https://github.com/ludobonnet/beanie-rss-feed-tools/blob/main/docs/hooks.md).
 
 == Screenshots ==
 
@@ -105,5 +105,5 @@ Yes, with a few lines of code. See the `rss_feed_tools_enabled` filter in the [d
 
 == Changelog ==
 
-= 1.0.0 =
+= 1.0.1 =
 * First public version.

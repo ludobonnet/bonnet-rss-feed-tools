@@ -3,6 +3,6 @@ includes:
 parameters:
 	level: 8
 	paths:
-		- rss-feed-tools.php
+		- beanie-rss-feed-tools.php
 		- uninstall.php
 		- src

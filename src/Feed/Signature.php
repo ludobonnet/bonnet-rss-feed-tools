@@ -2,14 +2,14 @@
 /**
  * Signature.
  *
- * @package RssFeedTools
+ * @package BeanieRssFeedTools
  */
 
 declare( strict_types=1 );
 
-namespace RssFeedTools\Feed;
+namespace BeanieRssFeedTools\Feed;
 
-use RssFeedTools\Position;
+use BeanieRssFeedTools\Position;
 use WP_Post;
 
 /**
@@ -36,7 +36,7 @@ final class Signature {
 	 */
 	public static function default_text(): string {
 		/* translators: Do not translate [post_title] and [site_name]: they are replaced by links. */
-		return __( '[post_title] was first published on [site_name].', 'rss-feed-tools' );
+		return __( '[post_title] was first published on [site_name].', 'beanie-rss-feed-tools' );
 	}
 
 	/**
@@ -68,6 +68,6 @@ final class Signature {
 		 * @param string  $html Signature.
 		 * @param WP_Post $post Current post.
 		 */
-		return (string) apply_filters( 'rss_feed_tools_signature', '<div class="rss-feed-tools-signature">' . $html . '</div>', $post );
+		return (string) apply_filters( 'beanie_rss_feed_tools_signature', '<div class="beanie-rss-feed-tools-signature">' . $html . '</div>', $post );
 	}
 }

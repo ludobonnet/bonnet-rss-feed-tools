@@ -2,12 +2,12 @@
 /**
  * Featured image.
  *
- * @package RssFeedTools
+ * @package BeanieRssFeedTools
  */
 
 declare( strict_types=1 );
 
-namespace RssFeedTools\Feed;
+namespace BeanieRssFeedTools\Feed;
 
 use WP_Post;
 
@@ -54,7 +54,7 @@ final class Image {
 		 * @param int     $image_id Attachment ID of the featured image.
 		 * @param WP_Post $post     Current post.
 		 */
-		$id     = (int) apply_filters( 'rss_feed_tools_image_id', (int) get_post_thumbnail_id( $post ), $post );
+		$id     = (int) apply_filters( 'beanie_rss_feed_tools_image_id', (int) get_post_thumbnail_id( $post ), $post );
 		$source = $id > 0 ? wp_get_attachment_image_src( $id, $size ) : false;
 		if ( ! $source ) {
 			return null;

@@ -1,24 +1,24 @@
 <?php
 /**
- * Plugin Name:       RSS Feed Tools – Shorten Posts, Add Images & Signature
- * Plugin URI:        https://github.com/ludobonnet/rss-feed-tools
+ * Plugin Name:       Beanie RSS Feed Tools
+ * Plugin URI:        https://github.com/ludobonnet/beanie-rss-feed-tools
  * Description:       Shorten the posts in your RSS feed, add featured images and sign them with a link to your site.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.8
  * Requires PHP:      8.1
  * Author:            Ludo Bonnet
  * Author URI:        https://bonnet.pro
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       rss-feed-tools
+ * Text Domain:       beanie-rss-feed-tools
  * Domain Path:       /languages
  *
- * @package RssFeedTools
+ * @package BeanieRssFeedTools
  */
 
 declare( strict_types=1 );
 
-namespace RssFeedTools;
+namespace BeanieRssFeedTools;
 
 defined( 'ABSPATH' ) || exit;
 

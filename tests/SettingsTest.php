@@ -2,15 +2,15 @@
 /**
  * Settings: defaults and sanitization.
  *
- * @package RssFeedTools
+ * @package BeanieRssFeedTools
  */
 
 declare( strict_types=1 );
 
-namespace RssFeedTools\Tests;
+namespace BeanieRssFeedTools\Tests;
 
-use RssFeedTools\Position;
-use RssFeedTools\Settings;
+use BeanieRssFeedTools\Position;
+use BeanieRssFeedTools\Settings;
 use WP_UnitTestCase;
 
 final class SettingsTest extends WP_UnitTestCase {

@@ -2,12 +2,12 @@
 /**
  * Shortened content.
  *
- * @package RssFeedTools
+ * @package BeanieRssFeedTools
  */
 
 declare( strict_types=1 );
 
-namespace RssFeedTools\Feed;
+namespace BeanieRssFeedTools\Feed;
 
 /**
  * Shortens HTML to a number of words. Keeps paragraphs, drops other markup.
