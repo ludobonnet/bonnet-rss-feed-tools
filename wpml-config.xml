@@ -1,6 +1,6 @@
 <wpml-config>
 	<admin-texts>
-		<key name="beanie_rss_feed_tools_settings">
+		<key name="bonnet_rss_feed_tools_settings">
 			<key name="excerpt_link_text"/>
 			<key name="signature_text"/>
 		</key>

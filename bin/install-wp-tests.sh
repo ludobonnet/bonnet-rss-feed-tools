@@ -7,7 +7,7 @@
 set -euo pipefail
 
 version=${1:-latest}
-target=${2:-${TMPDIR:-/tmp}/beanie-rss-feed-tools-wp-${version}}
+target=${2:-${TMPDIR:-/tmp}/bonnet-rss-feed-tools-wp-${version}}
 
 if [ "$version" = latest ]; then
 	version=$(curl -fsSL https://api.wordpress.org/core/version-check/1.7/ | php -r 'echo json_decode( stream_get_contents( STDIN ) )->offers[0]->version;')

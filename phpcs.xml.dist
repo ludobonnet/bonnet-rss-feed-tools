@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<ruleset name="Beanie RSS Feed Tools">
+<ruleset name="Bonnet RSS Feed Tools">
 	<description>WordPress coding standards, with PSR-4 file names.</description>
 	<file>.</file>
 	<exclude-pattern>/vendor/*</exclude-pattern>
@@ -17,10 +17,10 @@
 		<exclude name="WordPress.Files.FileName"/>
 	</rule>
 	<rule ref="WordPress.WP.I18n">
-		<properties><property name="text_domain" type="array"><element value="beanie-rss-feed-tools"/></property></properties>
+		<properties><property name="text_domain" type="array"><element value="bonnet-rss-feed-tools"/></property></properties>
 	</rule>
 	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
-		<properties><property name="prefixes" type="array"><element value="BeanieRssFeedTools"/><element value="beanie_rss_feed_tools"/></property></properties>
+		<properties><property name="prefixes" type="array"><element value="BonnetRssFeedTools"/><element value="bonnet_rss_feed_tools"/></property></properties>
 	</rule>
 
 	<!-- Tests: methods are named after the behaviour they check, and set up WordPress by hand. -->

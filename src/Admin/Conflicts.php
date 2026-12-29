@@ -2,12 +2,12 @@
 /**
  * Conflicts with other plugins.
  *
- * @package BeanieRssFeedTools
+ * @package BonnetRssFeedTools
  */
 
 declare( strict_types=1 );
 
-namespace BeanieRssFeedTools\Admin;
+namespace BonnetRssFeedTools\Admin;
 
 /**
  * Detects settings of other plugins that duplicate the signature.

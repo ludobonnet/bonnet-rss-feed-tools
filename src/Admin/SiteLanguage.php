@@ -2,12 +2,12 @@
 /**
  * Language of the site.
  *
- * @package BeanieRssFeedTools
+ * @package BonnetRssFeedTools
  */
 
 declare( strict_types=1 );
 
-namespace BeanieRssFeedTools\Admin;
+namespace BonnetRssFeedTools\Admin;
 
 /**
  * Feeds use the language of the site, screens the language of each user.

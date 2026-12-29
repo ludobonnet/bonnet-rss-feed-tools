@@ -2,17 +2,17 @@
 /**
  * Real feeds, rendered by WordPress and parsed as XML.
  *
- * @package BeanieRssFeedTools
+ * @package BonnetRssFeedTools
  */
 
 declare( strict_types=1 );
 
-namespace BeanieRssFeedTools\Tests;
+namespace BonnetRssFeedTools\Tests;
 
 use DOMDocument;
 use DOMXPath;
-use BeanieRssFeedTools\Feed\Pipeline;
-use BeanieRssFeedTools\Settings;
+use BonnetRssFeedTools\Feed\Pipeline;
+use BonnetRssFeedTools\Settings;
 use WP_UnitTestCase;
 
 final class FeedTest extends WP_UnitTestCase {
@@ -131,7 +131,7 @@ final class FeedTest extends WP_UnitTestCase {
 		$this->assertSame( 0, $xpath->query( '//item/content:encoded' )->length );
 		$this->assertStringContainsString( '<img ', $description );
 		$this->assertStringContainsString( 'Handmade summary', $description );
-		$this->assertStringContainsString( 'beanie-rss-feed-tools-signature', $description );
+		$this->assertStringContainsString( 'bonnet-rss-feed-tools-signature', $description );
 	}
 
 	public function test_enclosure_describes_the_real_file(): void {
@@ -270,9 +270,9 @@ final class FeedTest extends WP_UnitTestCase {
 	}
 
 	public function test_public_filters(): void {
-		add_filter( 'beanie_rss_feed_tools_excerpt_words', static fn(): int => 1 );
-		add_filter( 'beanie_rss_feed_tools_signature', static fn( string $html ): string => $html . '<!-- signed -->' );
-		add_filter( 'beanie_rss_feed_tools_image_id', '__return_zero' );
+		add_filter( 'bonnet_rss_feed_tools_excerpt_words', static fn(): int => 1 );
+		add_filter( 'bonnet_rss_feed_tools_signature', static fn( string $html ): string => $html . '<!-- signed -->' );
+		add_filter( 'bonnet_rss_feed_tools_image_id', '__return_zero' );
 		$xml = $this->feed( self::ALL );
 
 		$this->assertStringContainsString( '<p>One&hellip;', $xml );
@@ -281,10 +281,10 @@ final class FeedTest extends WP_UnitTestCase {
 	}
 
 	public function test_a_post_can_be_excluded(): void {
-		add_filter( 'beanie_rss_feed_tools_enabled', static fn( bool $enabled, \WP_Post $post, string $type ): bool => 'rss2' !== $type, 10, 3 );
+		add_filter( 'bonnet_rss_feed_tools_enabled', static fn( bool $enabled, \WP_Post $post, string $type ): bool => 'rss2' !== $type, 10, 3 );
 		$xml = $this->feed( self::ALL );
 
-		$this->assertStringNotContainsString( 'beanie-rss-feed-tools-signature', $xml );
+		$this->assertStringNotContainsString( 'bonnet-rss-feed-tools-signature', $xml );
 		$this->assertStringNotContainsString( '<enclosure', $xml );
 	}
 
@@ -295,7 +295,7 @@ final class FeedTest extends WP_UnitTestCase {
 
 		ob_start();
 		the_excerpt_rss();
-		$this->assertStringNotContainsString( 'beanie-rss-feed-tools', (string) ob_get_clean() );
+		$this->assertStringNotContainsString( 'bonnet-rss-feed-tools', (string) ob_get_clean() );
 	}
 
 	public function test_thumbnails_are_loaded_in_one_go(): void {

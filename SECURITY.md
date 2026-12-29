@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Please do not open a public issue. Use [private vulnerability reporting](https://github.com/ludobonnet/beanie-rss-feed-tools/security/advisories/new) on GitHub, and include:
+Please do not open a public issue. Use [private vulnerability reporting](https://github.com/ludobonnet/bonnet-rss-feed-tools/security/advisories/new) on GitHub, and include:
 
 - the version of the plugin, of WordPress and of PHP;
 - the steps to reproduce the problem;

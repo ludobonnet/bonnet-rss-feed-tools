@@ -2,14 +2,14 @@
 /**
  * Excerpt: shortening rules.
  *
- * @package BeanieRssFeedTools
+ * @package BonnetRssFeedTools
  */
 
 declare( strict_types=1 );
 
-namespace BeanieRssFeedTools\Tests;
+namespace BonnetRssFeedTools\Tests;
 
-use BeanieRssFeedTools\Feed\Excerpt;
+use BonnetRssFeedTools\Feed\Excerpt;
 use WP_UnitTestCase;
 
 final class ExcerptTest extends WP_UnitTestCase {

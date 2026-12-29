@@ -2,14 +2,14 @@
 /**
  * Feed changes, in order.
  *
- * @package BeanieRssFeedTools
+ * @package BonnetRssFeedTools
  */
 
 declare( strict_types=1 );
 
-namespace BeanieRssFeedTools\Feed;
+namespace BonnetRssFeedTools\Feed;
 
-use BeanieRssFeedTools\Settings;
+use BonnetRssFeedTools\Settings;
 use WP_Post;
 use WP_Query;
 
@@ -59,7 +59,7 @@ final class Pipeline {
 	 * Text of the link used when the setting is empty, in the language of the site.
 	 */
 	public static function default_link_text(): string {
-		return __( 'Read more', 'beanie-rss-feed-tools' );
+		return __( 'Read more', 'bonnet-rss-feed-tools' );
 	}
 
 	/**
@@ -82,7 +82,7 @@ final class Pipeline {
 		 * @param int     $words Number of words.
 		 * @param WP_Post $post  Current post.
 		 */
-		$words = max( 1, (int) apply_filters( 'beanie_rss_feed_tools_excerpt_words', $this->settings->excerpt_words, $post ) );
+		$words = max( 1, (int) apply_filters( 'bonnet_rss_feed_tools_excerpt_words', $this->settings->excerpt_words, $post ) );
 		$text  = '' !== $this->settings->excerpt_link_text ? $this->settings->excerpt_link_text : self::default_link_text();
 
 		return ( new Excerpt() )->shorten( $content, $words, $text, (string) get_permalink( $post ) );
@@ -218,7 +218,7 @@ final class Pipeline {
 		}
 
 		/**
-		 * Filters whether Beanie RSS Feed Tools changes a post in a feed.
+		 * Filters whether Bonnet RSS Feed Tools changes a post in a feed.
 		 *
 		 * @since 1.0.0
 		 *
@@ -226,7 +226,7 @@ final class Pipeline {
 		 * @param WP_Post $post      Current post.
 		 * @param string  $feed_type Type of feed: "rss2", "atom", "rdf"…
 		 */
-		return apply_filters( 'beanie_rss_feed_tools_enabled', true, $post, $feed_type ) ? $post : null;
+		return apply_filters( 'bonnet_rss_feed_tools_enabled', true, $post, $feed_type ) ? $post : null;
 	}
 
 	/**

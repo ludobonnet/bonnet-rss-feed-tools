@@ -1,189 +1,185 @@
-# Copyright (C) 2026 Ludo Bonnet
+# French translation of Bonnet RSS Feed Tools.
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Content-Transfer-Encoding: 8bit\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"MIME-Version: 1.0\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Project-Id-Version: Bonnet RSS Feed Tools\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bonnet-rss-feed-tools\n"
 "POT-Creation-Date: 2026-12-29T19:54:27+00:00\n"
-"Project-Id-Version: Beanie RSS Feed Tools 1.0.1\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/beanie-rss-feed-tools\n"
-"X-Domain: beanie-rss-feed-tools\n"
-"X-Generator: WP-CLI 3.0.1\n"
+"Last-Translator: Ludo Bonnet\n"
+"Language-Team: French\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Domain: bonnet-rss-feed-tools\n"
 
 #. Plugin Name of the plugin
-#: beanie-rss-feed-tools.php:3
-#: src/Admin/Page.php:45
-#: src/Admin/Page.php:110
-msgid "Beanie RSS Feed Tools"
-msgstr ""
+#: bonnet-rss-feed-tools.php:3 src/Admin/Page.php:45 src/Admin/Page.php:110
+msgid "Bonnet RSS Feed Tools"
+msgstr "Bonnet RSS Feed Tools"
 
 #. Plugin URI of the plugin
-#: beanie-rss-feed-tools.php:4
-msgid "https://github.com/ludobonnet/beanie-rss-feed-tools"
-msgstr ""
+#: bonnet-rss-feed-tools.php:4
+msgid "https://github.com/ludobonnet/bonnet-rss-feed-tools"
+msgstr "https://github.com/ludobonnet/bonnet-rss-feed-tools"
 
 #. Description of the plugin
-#: beanie-rss-feed-tools.php:5
+#: bonnet-rss-feed-tools.php:5
 msgid "Shorten the posts in your RSS feed, add featured images and sign them with a link to your site."
-msgstr ""
+msgstr "Raccourcissez les articles de votre flux RSS, ajoutez leur image mise en avant et signez-les avec un lien vers votre site."
 
 #. Author of the plugin
-#: beanie-rss-feed-tools.php:9
+#: bonnet-rss-feed-tools.php:9
 msgid "Ludo Bonnet"
-msgstr ""
+msgstr "Ludo Bonnet"
 
 #. Author URI of the plugin
-#: beanie-rss-feed-tools.php:10
+#: bonnet-rss-feed-tools.php:10
 msgid "https://bonnet.pro"
-msgstr ""
+msgstr "https://bonnet.pro"
 
 #: src/Admin/Page.php:65
 msgid "Settings"
-msgstr ""
+msgstr "Réglages"
 
 #: src/Admin/Page.php:84
 msgid "Post length"
-msgstr ""
+msgstr "Longueur des articles"
 
 #: src/Admin/Page.php:85
 msgid "Shorten posts"
-msgstr ""
+msgstr "Raccourcir les articles"
 
 #: src/Admin/Page.php:86
 msgid "Number of words"
-msgstr ""
+msgstr "Nombre de mots"
 
 #: src/Admin/Page.php:87
 msgid "Link text"
-msgstr ""
+msgstr "Texte du lien"
 
 #: src/Admin/Page.php:89
 msgid "Featured image"
-msgstr ""
+msgstr "Image mise en avant"
 
-#: src/Admin/Page.php:90
-#: src/Admin/Page.php:139
+#: src/Admin/Page.php:90 src/Admin/Page.php:139
 msgid "Add the image"
-msgstr ""
+msgstr "Ajouter l’image"
 
 #: src/Admin/Page.php:91
 msgid "Image size"
-msgstr ""
+msgstr "Taille de l’image"
 
 #: src/Admin/Page.php:93
 msgid "Signature"
-msgstr ""
+msgstr "Signature"
 
 #: src/Admin/Page.php:94
 msgid "Sign posts"
-msgstr ""
+msgstr "Signer les articles"
 
-#: src/Admin/Page.php:95
-#: src/Admin/Page.php:212
+#: src/Admin/Page.php:95 src/Admin/Page.php:212
 msgid "Position"
-msgstr ""
+msgstr "Position"
 
 #: src/Admin/Page.php:96
 msgid "Text"
-msgstr ""
+msgstr "Texte"
 
 #: src/Admin/Page.php:119
 msgid "Feed address:"
-msgstr ""
+msgstr "Adresse du flux :"
 
 #: src/Admin/Page.php:130
 msgid "Feed readers and caches can take a few hours to show your changes."
-msgstr ""
+msgstr "Les lecteurs de flux et les caches peuvent mettre quelques heures à afficher vos modifications."
 
 #: src/Admin/Page.php:140
 msgid "At the start of the content, for people"
-msgstr ""
+msgstr "Au début du contenu, pour les lecteurs"
 
 #: src/Admin/Page.php:142
 msgid "As an enclosure, for newsletters and most feed readers"
-msgstr ""
+msgstr "En pièce jointe (enclosure), pour les newsletters et la plupart des lecteurs de flux"
 
 #: src/Admin/Page.php:144
 msgid "As Media RSS, for news aggregators"
-msgstr ""
+msgstr "En Media RSS, pour les agrégateurs d’actualités"
 
 #: src/Admin/Page.php:155
 msgid "Original image"
-msgstr ""
+msgstr "Image d’origine"
 
 #. translators: 1: name of an image size, 2: maximum width, 3: maximum height, in pixels.
 #: src/Admin/Page.php:158
 #, php-format
 msgid "%1$s (%2$d × %3$d)"
-msgstr ""
+msgstr "%1$s (%2$d × %3$d)"
 
 #: src/Admin/Page.php:169
 msgid "Shorten posts and add a “Read more” link"
-msgstr ""
+msgstr "Raccourcir les articles et ajouter un lien « Lire la suite »"
 
 #: src/Admin/Page.php:182
 msgid "Counted in characters for languages written without spaces."
-msgstr ""
+msgstr "Compté en caractères pour les langues qui s’écrivent sans espaces."
 
 #: src/Admin/Page.php:201
 msgid "Add a signature to each post"
-msgstr ""
+msgstr "Ajouter une signature à chaque article"
 
 #: src/Admin/Page.php:209
 msgid "After the content"
-msgstr ""
+msgstr "Après le contenu"
 
 #: src/Admin/Page.php:210
 msgid "Before the content"
-msgstr ""
+msgstr "Avant le contenu"
 
 #. translators: 1 to 4: placeholders, such as [post_title].
 #: src/Admin/Page.php:238
 #, php-format
 msgid "Available: %1$s and %2$s (links), %3$s and %4$s (addresses). Basic HTML is allowed."
-msgstr ""
+msgstr "Disponibles : %1$s et %2$s (liens), %3$s et %4$s (adresses). Le HTML simple est autorisé."
 
 #: src/Admin/Page.php:252
 msgid "Your feed is not modified: no option is active yet."
-msgstr ""
+msgstr "Votre flux n’est pas modifié : aucune option n’est active pour le moment."
 
 #: src/Admin/Page.php:255
 msgid "Yoast SEO also adds text to each post of your feed. Empty its RSS settings to avoid a double signature."
-msgstr ""
+msgstr "Yoast SEO ajoute aussi du texte à chaque article de votre flux. Videz ses réglages RSS pour éviter une double signature."
 
 #: src/Admin/Page.php:258
 msgid "Shortening posts has no effect: WordPress already sends summaries only (Settings > Reading)."
-msgstr ""
+msgstr "Raccourcir les articles est sans effet : WordPress n’envoie déjà que des extraits (Réglages > Lecture)."
 
 #: src/Admin/Preview.php:32
 msgid "Preview of the latest post"
-msgstr ""
+msgstr "Aperçu du dernier article"
 
 #: src/Admin/Preview.php:34
 msgid "Publish a post to see the preview."
-msgstr ""
+msgstr "Publiez un article pour voir l’aperçu."
 
 #: src/Admin/Preview.php:40
 msgid "With the saved settings, without the changes made by other plugins."
-msgstr ""
+msgstr "Avec les réglages enregistrés, sans les modifications des autres extensions."
 
 #: src/Admin/Preview.php:41
 msgid "What people see"
-msgstr ""
+msgstr "Ce que voient les lecteurs"
 
 #: src/Admin/Preview.php:43
 msgid "What feed readers receive"
-msgstr ""
+msgstr "Ce que reçoivent les lecteurs de flux"
 
 #: src/Feed/Pipeline.php:62
 msgid "Read more"
-msgstr ""
+msgstr "Lire la suite"
 
 #. translators: Do not translate [post_title] and [site_name]: they are replaced by links.
 #: src/Feed/Signature.php:39
 msgid "[post_title] was first published on [site_name]."
-msgstr ""
+msgstr "[post_title] a d’abord été publié sur [site_name]."

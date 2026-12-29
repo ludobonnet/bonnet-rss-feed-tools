@@ -2,15 +2,15 @@
 /**
  * Preview of the feed.
  *
- * @package BeanieRssFeedTools
+ * @package BonnetRssFeedTools
  */
 
 declare( strict_types=1 );
 
-namespace BeanieRssFeedTools\Admin;
+namespace BonnetRssFeedTools\Admin;
 
-use BeanieRssFeedTools\Feed\Pipeline;
-use BeanieRssFeedTools\Settings;
+use BonnetRssFeedTools\Feed\Pipeline;
+use BonnetRssFeedTools\Settings;
 use WP_Post;
 
 /**
@@ -29,19 +29,19 @@ final class Preview {
 			)
 		);
 
-		echo '<h2>' . esc_html__( 'Preview of the latest post', 'beanie-rss-feed-tools' ) . '</h2>';
+		echo '<h2>' . esc_html__( 'Preview of the latest post', 'bonnet-rss-feed-tools' ) . '</h2>';
 		if ( ! $posts ) {
-			echo '<p>' . esc_html__( 'Publish a post to see the preview.', 'beanie-rss-feed-tools' ) . '</p>';
+			echo '<p>' . esc_html__( 'Publish a post to see the preview.', 'bonnet-rss-feed-tools' ) . '</p>';
 			return;
 		}
 
 		[ $html, $xml ] = SiteLanguage::run( static fn(): array => self::build( $posts[0] ) );
 		?>
-		<p><?php esc_html_e( 'With the saved settings, without the changes made by other plugins.', 'beanie-rss-feed-tools' ); ?></p>
-		<h3><?php esc_html_e( 'What people see', 'beanie-rss-feed-tools' ); ?></h3>
-		<div class="card beanie-rss-feed-tools-preview" style="max-width:60em"><?php echo wp_kses_post( $html ); ?></div>
-		<h3 id="beanie-rss-feed-tools-xml"><?php esc_html_e( 'What feed readers receive', 'beanie-rss-feed-tools' ); ?></h3>
-		<pre class="card" style="max-width:60em;max-height:24em;overflow:auto;white-space:pre-wrap" dir="ltr" tabindex="0" role="region" aria-labelledby="beanie-rss-feed-tools-xml"><code><?php echo esc_html( $xml ); ?></code></pre>
+		<p><?php esc_html_e( 'With the saved settings, without the changes made by other plugins.', 'bonnet-rss-feed-tools' ); ?></p>
+		<h3><?php esc_html_e( 'What people see', 'bonnet-rss-feed-tools' ); ?></h3>
+		<div class="card bonnet-rss-feed-tools-preview" style="max-width:60em"><?php echo wp_kses_post( $html ); ?></div>
+		<h3 id="bonnet-rss-feed-tools-xml"><?php esc_html_e( 'What feed readers receive', 'bonnet-rss-feed-tools' ); ?></h3>
+		<pre class="card" style="max-width:60em;max-height:24em;overflow:auto;white-space:pre-wrap" dir="ltr" tabindex="0" role="region" aria-labelledby="bonnet-rss-feed-tools-xml"><code><?php echo esc_html( $xml ); ?></code></pre>
 		<?php
 	}
 

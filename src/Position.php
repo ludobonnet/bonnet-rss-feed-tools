@@ -2,12 +2,12 @@
 /**
  * Position of the signature.
  *
- * @package BeanieRssFeedTools
+ * @package BonnetRssFeedTools
  */
 
 declare( strict_types=1 );
 
-namespace BeanieRssFeedTools;
+namespace BonnetRssFeedTools;
 
 enum Position: string {
 	case Start = 'start';

@@ -2,15 +2,15 @@
 /**
  * Signature: placeholders, position and escaping.
  *
- * @package BeanieRssFeedTools
+ * @package BonnetRssFeedTools
  */
 
 declare( strict_types=1 );
 
-namespace BeanieRssFeedTools\Tests;
+namespace BonnetRssFeedTools\Tests;
 
-use BeanieRssFeedTools\Feed\Signature;
-use BeanieRssFeedTools\Position;
+use BonnetRssFeedTools\Feed\Signature;
+use BonnetRssFeedTools\Position;
 use WP_UnitTestCase;
 
 final class SignatureTest extends WP_UnitTestCase {
@@ -23,7 +23,7 @@ final class SignatureTest extends WP_UnitTestCase {
 		$html = ( new Signature() )->render( '[post_title] on [site_name], [post_url] [site_url]', $post );
 
 		$this->assertSame(
-			'<div class="beanie-rss-feed-tools-signature"><p><a href="' . $url . '">My title</a> on <a href="http://example.org">Tom &amp; Co</a>, ' . $url . ' http://example.org</p>' . "\n" . '</div>',
+			'<div class="bonnet-rss-feed-tools-signature"><p><a href="' . $url . '">My title</a> on <a href="http://example.org">Tom &amp; Co</a>, ' . $url . ' http://example.org</p>' . "\n" . '</div>',
 			$html
 		);
 	}
@@ -33,7 +33,7 @@ final class SignatureTest extends WP_UnitTestCase {
 		$signature = new Signature();
 
 		$this->assertStringEndsWith( '</div>', $signature->add( '<p>Body</p>', 'Sign', Position::End, $post ) );
-		$this->assertStringStartsWith( '<div class="beanie-rss-feed-tools-signature">', $signature->add( '<p>Body</p>', 'Sign', Position::Start, $post ) );
+		$this->assertStringStartsWith( '<div class="bonnet-rss-feed-tools-signature">', $signature->add( '<p>Body</p>', 'Sign', Position::Start, $post ) );
 	}
 
 	public function test_empty_text_uses_the_translated_default(): void {

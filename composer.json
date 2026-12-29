@@ -1,5 +1,5 @@
 {
-  "name": "ludobonnet/beanie-rss-feed-tools",
+  "name": "ludobonnet/bonnet-rss-feed-tools",
   "description": "Shorten the posts in your RSS feed, add featured images and sign them with a link to your site.",
   "type": "wordpress-plugin",
   "license": "GPL-2.0-or-later",

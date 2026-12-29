@@ -2,15 +2,15 @@
 /**
  * Entry point.
  *
- * @package BeanieRssFeedTools
+ * @package BonnetRssFeedTools
  */
 
 declare( strict_types=1 );
 
-namespace BeanieRssFeedTools;
+namespace BonnetRssFeedTools;
 
-use BeanieRssFeedTools\Admin\Page;
-use BeanieRssFeedTools\Feed\Pipeline;
+use BonnetRssFeedTools\Admin\Page;
+use BonnetRssFeedTools\Feed\Pipeline;
 
 /**
  * Connects each part of the plugin to WordPress.

@@ -67,12 +67,12 @@ jobs:
       - run: composer audit
       - name: Translation template is up to date
         run: |
-          wp i18n make-pot . /tmp/beanie-rss-feed-tools.pot --domain=beanie-rss-feed-tools --exclude=vendor,tests,build
-          diff <(grep -v '^"' languages/beanie-rss-feed-tools.pot | grep -v '^#:') <(grep -v '^"' /tmp/beanie-rss-feed-tools.pot | grep -v '^#:')
+          wp i18n make-pot . /tmp/bonnet-rss-feed-tools.pot --domain=bonnet-rss-feed-tools --exclude=vendor,tests,build
+          diff <(grep -v '^"' languages/bonnet-rss-feed-tools.pot | grep -v '^#:') <(grep -v '^"' /tmp/bonnet-rss-feed-tools.pot | grep -v '^#:')
       - name: French translation is complete
         run: |
           sudo apt-get install -y -qq gettext > /dev/null
-          msgfmt --check --statistics -o /dev/null languages/beanie-rss-feed-tools-fr_FR.po 2>&1 | tee /tmp/stats
+          msgfmt --check --statistics -o /dev/null languages/bonnet-rss-feed-tools-fr_FR.po 2>&1 | tee /tmp/stats
           ! grep -qE 'untranslated|fuzzy' /tmp/stats
 
   plugin-check:
@@ -80,7 +80,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - name: Build
-        run: mkdir -p build && rsync -a --exclude-from=.distignore ./ build/beanie-rss-feed-tools/
+        run: mkdir -p build && rsync -a --exclude-from=.distignore ./ build/bonnet-rss-feed-tools/
       - uses: wordpress/plugin-check-action@v1
         with:
-          build-dir: build/beanie-rss-feed-tools
+          build-dir: build/bonnet-rss-feed-tools
